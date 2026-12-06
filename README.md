@@ -11,16 +11,20 @@ This project demonstrates batch CRUD operations in the [Blazor Scheduler](https:
 
 ## Features
 
-* Batch CRUD operations using OData adaptor
-* Real-time event scheduling and management
-* Integration with Syncfusion Blazor Scheduler
-* Responsive design for multiple screen sizes
-* Efficient data synchronization
+- **CRUD operations with OData adaptor** - Demonstrates how to perform Create, Read, Update, and Delete operations in the Scheduler using the Syncfusion DataManager OData Adaptor.
+- **OData service integration** - Connects the Scheduler to OData-compliant services for efficient data retrieval and management.
+- **Remote appointment management** - Loads and manages scheduling data directly from a remote OData data source.
+- **Automatic data synchronization** - Synchronizes appointment changes between the Scheduler and the backend service in real time.
+- **Event creation and editing** - Supports adding, updating, and deleting appointments through the Scheduler's built-in editing interface.
+- **Query-based data operations** - Utilizes OData query capabilities for filtering, sorting, and processing scheduling data.
+- **Scalable data handling** - Provides an efficient solution for managing large scheduling datasets in enterprise applications.
+- **DataManager integration** - Leverages Syncfusion DataManager to simplify communication between the Scheduler and OData services.
+- **Syncfusion Scheduler integration** - Showcases OData-based data binding and CRUD capabilities available in the Syncfusion Blazor Scheduler component.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -33,13 +37,19 @@ This project demonstrates batch CRUD operations in the [Blazor Scheduler](https:
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the (`BlazorSchedulerCrud.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Blazor-Scheduler-CRUD-using-ODATA-adaptor
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
@@ -49,7 +59,7 @@ Open the URL displayed in the terminal after the application starts.
 
 Configure the OData service endpoint in your application settings to enable communication between the Blazor Scheduler and your backend data service. Ensure your OData service supports batch operations for optimal performance.
 
-## Documentation Links
+## Documentation
 
 For more information on Syncfusion Blazor Scheduler and OData integration, refer to the following resources:
 
